@@ -1,0 +1,46 @@
+{
+  "appId": "com.aimultirole.ide.desktop",
+  "productName": "AI Multi-Role Intelligent IDE Desktop",
+  "asar": true,
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**",
+    "electron/**",
+    "package.json"
+  ],
+  "extraMetadata": {
+    "main": "electron/main.js"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "public/favicon.ico"
+  },
+  "mac": {
+    "target": [
+      "dmg"
+    ],
+    "category": "public.app-category.developer-tools",
+    "icon": "public/favicon.ico"
+  },
+  "linux": {
+    "target": [
+      "AppImage"
+    ],
+    "category": "Development",
+    "icon": "public/favicon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}
+

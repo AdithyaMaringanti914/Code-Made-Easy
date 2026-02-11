@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Light mode */
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 224 20% 15%;
+
+    --card: 220 20% 97%;
+    --card-foreground: 224 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 20% 15%;
+
+    --primary: 230 80% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 93%;
+    --secondary-foreground: 224 20% 25%;
+
+    --muted: 220 15% 93%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 260 60% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 230 80% 56%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 220 20% 97%;
+    --sidebar-foreground: 220 10% 35%;
+    --sidebar-primary: 230 80% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 93%;
+    --sidebar-accent-foreground: 224 20% 15%;
+    --sidebar-border: 220 15% 90%;
+    --sidebar-ring: 230 80% 56%;
+
+    /* IDE-specific tokens */
+    --ide-bg: 220 20% 98%;
+    --ide-surface: 0 0% 100%;
+    --ide-surface-hover: 220 15% 96%;
+    --ide-surface-active: 220 15% 93%;
+    --ide-text: 224 20% 15%;
+    --ide-text-secondary: 220 10% 45%;
+    --ide-text-muted: 220 10% 60%;
+    --ide-border: 220 15% 88%;
+    --ide-border-subtle: 220 15% 92%;
+    --ide-panel: 220 20% 97%;
+    --ide-overlay: 0 0% 0%;
+  }
+
+  /* Dark mode */
+  .dark {
+    --background: 240 10% 4%;
+    --foreground: 220 15% 90%;
+
+    --card: 240 10% 6%;
+    --card-foreground: 220 15% 90%;
+
+    --popover: 240 10% 8%;
+    --popover-foreground: 220 15% 90%;
+
+    --primary: 239 84% 67%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 10% 14%;
+    --secondary-foreground: 220 15% 80%;
+
+    --muted: 240 10% 14%;
+    --muted-foreground: 220 10% 50%;
+
+    --accent: 270 70% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 10% 12%;
+    --input: 240 10% 12%;
+    --ring: 239 84% 67%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 240 10% 5%;
+    --sidebar-foreground: 220 10% 70%;
+    --sidebar-primary: 239 84% 67%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 10% 12%;
+    --sidebar-accent-foreground: 220 15% 90%;
+    --sidebar-border: 240 10% 10%;
+    --sidebar-ring: 239 84% 67%;
+
+    /* IDE-specific tokens */
+    --ide-bg: 240 10% 4%;
+    --ide-surface: 240 10% 6%;
+    --ide-surface-hover: 240 10% 8%;
+    --ide-surface-active: 240 10% 10%;
+    --ide-text: 220 15% 90%;
+    --ide-text-secondary: 220 10% 60%;
+    --ide-text-muted: 220 10% 35%;
+    --ide-border: 240 10% 10%;
+    --ide-border-subtle: 240 10% 8%;
+    --ide-panel: 240 10% 5%;
+    --ide-overlay: 0 0% 0%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
